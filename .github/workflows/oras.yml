@@ -1,5 +1,7 @@
 name: Oro testai
-on: push
+on: 
+ push:
+ pull_request:
 
 jobs:
   testai:
@@ -7,5 +9,13 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Paleisti testą
-        run: ./oras-testas.sh
+        run: bash oras-testas.sh
         working-directory: failai
+
+  ribu-testai:
+   runs-on: ubuntu-latest
+   steps:
+    - uses: actions/checkout@v6
+    - name: Paleisti ribu testa
+      run: bash ribu-testas.sh
+      working-directory: failai
