@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Paleisti testą
-        run: ./oras-testas.sh
+        run: bash oras-testas.sh
         working-directory: failai
 
   ribu-testai:
@@ -17,5 +17,5 @@ jobs:
    steps:
     - uses: actions/checkout@v6
     - name: Paleisti ribu testa
-      run: ./ribu-testas.sh
+      run: bash ribu-testas.sh
       working-directory: failai
